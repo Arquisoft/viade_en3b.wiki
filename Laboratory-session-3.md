@@ -19,4 +19,5 @@ We have stablished the parts of the documentation that each member has to delive
 * Miguel Cuesta: Part 8
 * Elena & Lucía: Part 5
 * Carmen & Miguel: Part 4
+
 We have accorded to create the issues for each part of the documentation.
