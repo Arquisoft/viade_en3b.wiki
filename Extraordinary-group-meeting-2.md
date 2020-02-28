@@ -1,7 +1,9 @@
-Developers: * Pablo Cañal
-            *  Miguel Cuesta
-            * Lucía Megido
-            * Elena Rodríguez
+Date: 28/2/2020
+Developers: 
+* Pablo Cañal
+*  Miguel Cuesta
+* Lucía Megido
+* Elena Rodríguez
 
 Duration: 55 minutes
 
