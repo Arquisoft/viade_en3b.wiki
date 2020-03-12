@@ -36,6 +36,9 @@ In principle, the work distribution is to be done as follows:
 * Elena: See Routes - info and share functionality.
 * Carmen: See Routes - info and share functionality.
 
+### Other changes to be done
+* The map needs to be isolated to an independent component. This means, the route example must be taken out (uncoupled) from the map itself.
+
 Legend:
  * **Bold**: panel/view.
  * _**Bold and Italic**_: button.
