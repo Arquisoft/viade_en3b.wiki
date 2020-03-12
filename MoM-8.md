@@ -39,6 +39,10 @@ In principle, the work distribution is to be done as follows:
 ### Other changes to be done
 * The map needs to be isolated to an independent component. This means, the route example must be taken out (uncoupled) from the map itself.
 
-Legend:
+
+***
+
+
+#### Legend
  * **Bold**: panel/view.
  * _**Bold and Italic**_: button.
